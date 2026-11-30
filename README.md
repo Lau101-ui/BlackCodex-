@@ -8,14 +8,11 @@ Static site (plain HTML, CSS and JavaScript). No build step, no server, no datab
 3. Settings, then Pages. Source: Deploy from a branch. Branch: `main`, folder `/ (root)`. Save.
 4. The site goes live at https://lau101-ui.github.io/BlackCodex-/ after a minute or two.
 
-## Replace before launch
-Everything outlined with a dashed amber border is a placeholder:
-- Package names, prices and what is included (packages.html)
-- Add-on prices (packages.html)
-- Deposit, cancellation, delivery and revision details (terms.html)
-- Link to the wallpaper app (index.html, "Things I build")
-Delete the "Draft for review" boxes on terms.html and privacy.html once reviewed.
-To remove an amber outline, delete `class="todo"` from that element.
+## Content and business details to keep current
+- Keep project descriptions, service scope and contact details accurate.
+- Quotes should confirm each project's deliverables, timeline, payment schedule, revisions and usage rights before work begins.
+- The LAUPIXELS entry is a portfolio reference; add a public demo link only when a stable public URL is ready.
+- Have the terms and privacy wording reviewed against actual business practices and applicable Malawi law before relying on it as a formal legal document.
 
 ## Add a video to a project
 In index.html or work.html, find the project button and set `data-video` to a YouTube
