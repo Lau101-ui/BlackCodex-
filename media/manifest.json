@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "status": "awaiting_source_review",
+  "rules": {
+    "never_publish_without_permission": true,
+    "never_infer_project_mapping_from_drive_order": true,
+    "never_replace_pending_media_with_generated_artwork": true,
+    "store_only_optimized_derivatives_in_repository": true
+  },
+  "projects": [
+    {
+      "slug": "matama",
+      "title": "MATAMA",
+      "status": "unverified",
+      "assets": []
+    },
+    {
+      "slug": "ndalama",
+      "title": "Ndalama",
+      "status": "unverified",
+      "assets": []
+    },
+    {
+      "slug": "chimanyano",
+      "title": "Chimanyano ceremony",
+      "status": "unverified",
+      "assets": []
+    },
+    {
+      "slug": "finale-dinner",
+      "title": "Finale Dinner",
+      "status": "unverified",
+      "assets": []
+    },
+    {
+      "slug": "benjamin-button-cypher",
+      "title": "Benjamin Button Cypher",
+      "status": "unverified",
+      "assets": []
+    },
+    {
+      "slug": "ceret-fashions",
+      "title": "Cerêt Fashions",
+      "status": "unverified",
+      "assets": []
+    },
+    {
+      "slug": "dreamweaver-original-furniture",
+      "title": "Dreamweaver Original Furniture",
+      "status": "unverified",
+      "assets": []
+    },
+    {
+      "slug": "orientation-welcome",
+      "title": "Orientation welcome",
+      "status": "unverified",
+      "assets": []
+    }
+  ],
+  "unassigned_source_exports": [
+    {
+      "source": "Google Drive export 1",
+      "status": "shared_link_not_retrieved",
+      "project_slug": null
+    },
+    {
+      "source": "Google Drive export 2",
+      "status": "shared_link_not_retrieved",
+      "project_slug": null
+    },
+    {
+      "source": "Google Drive export 3",
+      "status": "shared_link_not_retrieved",
+      "project_slug": null
+    },
+    {
+      "source": "Google Drive export 4",
+      "status": "shared_link_not_retrieved",
+      "project_slug": null
+    }
+  ]
+}
