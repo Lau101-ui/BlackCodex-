@@ -16,3 +16,14 @@
 .archive-intro h1{font-size:clamp(76px,11vw,150px);line-height:.84;letter-spacing:-.055em}
 .project-title h1{font-size:clamp(76px,10.5vw,150px);line-height:.84;letter-spacing:-.055em}
 @media(max-width:760px){.archive-intro h1{font-size:clamp(76px,15vw,120px)}.project-title h1{font-size:clamp(78px,16vw,125px)}}
+
+/* Contact page */
+.contact-options{border-top:1px solid var(--line);margin-top:45px}
+.contact-options>a,.contact-options>div{display:grid;grid-template-columns:150px 1fr 30px;gap:20px;align-items:center;padding:28px 0;border-bottom:1px solid var(--line)}
+.contact-options span{font-size:9px;letter-spacing:.13em;color:var(--soft)}
+.contact-options strong{font:600 clamp(22px,3vw,42px)/1.1 var(--sans);font-weight:500}
+.contact-options b{font-size:20px;color:var(--green);font-weight:400}
+.contact-options>a:hover strong{color:var(--green)}
+.contact-options small{grid-column:2;color:var(--soft);font-size:12px}
+.contact-footnote{max-width:48ch;color:var(--soft);font-size:13px;margin:45px 0 110px}
+@media(max-width:600px){.contact-options>a,.contact-options>div{grid-template-columns:1fr 25px;gap:9px}.contact-options span{grid-column:1/-1}.contact-options strong{font-size:21px}.contact-options small{grid-column:1/-1}}
