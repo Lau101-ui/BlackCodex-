@@ -11,3 +11,16 @@ footer{padding:28px var(--pad);display:flex;justify-content:space-between;align-
 @media(max-width:800px){.topbar{grid-template-columns:1fr auto;height:72px}.top-note{display:none}.opening{grid-template-columns:1fr;min-height:0;padding-top:65px}.opening-copy{padding:0}.opening h1{font-size:clamp(84px,17vw,140px);margin:38px 0}.hero-media{height:65vw;min-height:300px}.edition{margin-top:35px}.work-heading{margin:48px 0 55px}.work-row,.work-row.reverse{grid-template-columns:1fr;gap:22px}.work-row.reverse .row-media{order:0}.row-media{aspect-ratio:16/10}.row-info h3{margin-top:14px}.row-info p{margin-bottom:20px}.work-list{gap:60px}.about-grid{grid-template-columns:1fr;gap:45px;margin-top:55px}.about-copy{padding:0}.about h2{font-size:clamp(76px,14vw,112px)}}
 @media(max-width:520px){.topbar nav{gap:14px;font-size:9px}.logo img{width:96px}.opening{padding-top:45px}.opening h1{font-size:clamp(76px,19vw,105px)}.opening-bottom{align-items:flex-start;flex-direction:column;gap:22px}.hero-media{min-height:250px}.media-caption{max-width:190px;line-height:1.4}.section-rail{font-size:8px}.section-rail span:last-child{max-width:45%;text-align:right}.work-heading{display:block}.work-heading p{margin-top:25px}.work-heading h2{font-size:clamp(72px,17vw,100px)}.row-media{min-height:210px}.archive-link{align-items:flex-start;flex-direction:column;gap:20px}.about h2{font-size:clamp(70px,16vw,90px)}.contact-band{align-items:flex-start;flex-direction:column;gap:24px}footer{flex-wrap:wrap;gap:18px}footer>span{font-size:8px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+
+
+/* Refinement pass: let the future project imagery carry the visual weight. */
+.opening h1{font-size:clamp(76px,9.2vw,138px);line-height:.86;letter-spacing:-.055em;margin:42px 0 38px}
+.work-heading h2,.about h2{font-size:clamp(68px,8.2vw,116px);line-height:.88;letter-spacing:-.05em}
+.row-info h3{font-size:clamp(42px,5.4vw,72px);line-height:.92}
+.hero-media,.row-media,.project-hero-media{background:#20211d}
+.media-pending:before,.media-pending:after{display:none}
+.pending-mark{font:600 clamp(18px,2.2vw,30px)/1.15 var(--sans);letter-spacing:.14em;color:#85847b}
+.pending-mark i{display:none}
+.media-index,.media-caption{font-size:9px;letter-spacing:.12em}
+@media(max-width:800px){.opening h1{font-size:clamp(76px,14vw,116px)}.work-heading h2,.about h2{font-size:clamp(66px,12vw,100px)}}
+@media(max-width:520px){.opening h1{font-size:clamp(68px,16vw,94px)}.work-heading h2,.about h2{font-size:clamp(62px,14vw,86px)}}
