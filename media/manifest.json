@@ -55,6 +55,25 @@
       "title": "Orientation welcome",
       "status": "unverified",
       "assets": []
+    },
+    {
+      "slug": "zucci-shabil-ootd",
+      "title": "Zucci & Shabil — OOTD",
+      "status": "credit_confirmed_media_pending_permission_to_confirm",
+      "year": 2026,
+      "credit": "Filming & editing — BlackCodex Creative",
+      "assets": [],
+      "notes": "User confirms they personally filmed and edited this project. Reference screenshot received in chat; original-resolution still not available to repository workflow."
+    },
+    {
+      "slug": "mo-excellence-programme",
+      "title": "MO Excellence Programme",
+      "status": "credit_confirmed_media_pending_permission_to_confirm",
+      "year": null,
+      "client": "Mzuzu University",
+      "credit": "Filming & editing — BlackCodex Creative",
+      "assets": [],
+      "notes": "User confirms they personally filmed and edited this project. Reference screenshot received in chat; official programme title/year and institutional publication permission should be confirmed."
     }
   ],
   "unassigned_source_exports": [
