@@ -27,3 +27,23 @@
 .contact-options small{grid-column:2;color:var(--soft);font-size:12px}
 .contact-footnote{max-width:48ch;color:var(--soft);font-size:13px;margin:45px 0 110px}
 @media(max-width:600px){.contact-options>a,.contact-options>div{grid-template-columns:1fr 25px;gap:9px}.contact-options span{grid-column:1/-1}.contact-options strong{font-size:21px}.contact-options small{grid-column:1/-1}}
+
+
+/* Shared header and media states for archive/project pages */
+.topbar{min-height:88px;padding:16px var(--pad);display:grid;grid-template-columns:1fr 1fr 1fr;align-items:center;gap:20px;border-bottom:1px solid var(--line)}
+.topbar .logo img{display:block;width:106px;height:auto}
+.top-note{font-size:8px;line-height:1.5;letter-spacing:.14em;color:var(--soft)}
+.top-note i{font-style:normal;color:var(--red)}
+.topbar nav{display:flex;justify-content:flex-end;gap:clamp(14px,2.5vw,34px);font-size:9px;letter-spacing:.12em}
+.topbar nav a:last-child{color:var(--green)}
+.kicker{font-size:9px;letter-spacing:.15em;color:var(--soft);margin:0}
+.live-dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--red);margin:0 9px 1px 0}
+.media-pending{background:#20211d;border:1px solid rgba(232,229,220,.14);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.media-index,.media-caption{position:absolute;left:18px;right:18px;font-size:8px;letter-spacing:.13em;color:#92938a}
+.media-index{top:18px}
+.media-caption{bottom:18px;text-align:right}
+.pending-mark{display:flex;align-items:center;justify-content:center;gap:22px;text-align:center;color:#92938a}
+.pending-mark span{font-size:10px;line-height:1.7;letter-spacing:.17em}
+.pending-mark i{display:block;width:1px;height:54px;background:var(--red);opacity:.8}
+@media(max-width:760px){.topbar{grid-template-columns:1fr auto;min-height:76px}.top-note{display:none}.topbar nav{gap:14px;font-size:8px}.topbar .logo img{width:90px}.project-hero-media{height:68vw;min-height:280px}}
+@media(max-width:460px){.topbar{padding-block:12px}.topbar nav{gap:10px;font-size:7px}.media-index,.media-caption{left:10px;right:10px;font-size:7px}.pending-mark{gap:14px}}
