@@ -1,0 +1,41 @@
+.web-hero,.web-offer,.web-principles,.web-process,.web-fit{padding-inline:var(--pad)}
+.web-hero{padding-top:clamp(65px,9vw,125px);padding-bottom:28px}
+.web-kicker,.web-section-label,.web-hero-foot{display:flex;justify-content:space-between;gap:20px;font-size:8px;letter-spacing:.14em;color:var(--muted)}
+.web-kicker{border-top:1px solid var(--line);padding-top:14px}
+.web-hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:8vw;align-items:end;padding:clamp(65px,9vw,125px) 0}
+.web-hero h1,.web-offer h2,.web-principles h2,.web-fit h2{font:650 clamp(76px,11vw,158px)/.79 var(--display);letter-spacing:-.05em;text-transform:uppercase;margin:0}
+.web-hero h1 i,.web-offer h2 i,.web-principles h2 i,.web-fit h2 i{font-style:normal;color:var(--red)}
+.web-intro{max-width:520px;padding-bottom:8px}
+.web-lede{font-size:clamp(21px,2.4vw,34px);line-height:1.22;color:var(--paper);margin:0 0 25px}
+.web-intro>p:not(.web-lede){max-width:43ch;color:#b8b6ad;font-size:14px;line-height:1.65;margin-bottom:32px}
+.web-primary,.web-fit-copy>a{display:inline-flex;gap:25px;border-bottom:1px solid var(--green);padding-bottom:10px;font-size:9px;letter-spacing:.13em}
+.web-primary b,.web-fit-copy>a b{color:var(--green);font-weight:400}
+.web-hero-foot{border-top:1px solid var(--line);padding-top:14px}
+.web-offer,.web-principles,.web-process{padding-top:clamp(75px,9vw,130px);padding-bottom:clamp(75px,9vw,130px);border-top:1px solid var(--line)}
+.web-offer-grid,.web-principles-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:9vw;padding-top:75px}
+.web-offer h2,.web-principles h2{font-size:clamp(60px,8vw,112px)}
+.web-offer-grid>div:first-child>p{max-width:37ch;color:var(--muted);font-size:13px;line-height:1.65;margin-top:28px}
+.web-services{border-top:1px solid var(--line)}
+.web-services article{display:grid;grid-template-columns:34px 1fr 150px;gap:18px;align-items:start;padding:23px 0;border-bottom:1px solid var(--line)}
+.web-services article>span,.principles-list article>b{color:var(--red);font-size:9px;letter-spacing:.1em}
+.web-services h3,.principles-list h3,.process-grid h3{font-size:clamp(17px,1.8vw,23px);font-weight:500;margin:0 0 7px}
+.web-services p,.principles-list p,.process-grid p{font-size:11px;color:var(--muted);line-height:1.6;margin:0;max-width:42ch}
+.web-services small{font-size:7px;letter-spacing:.11em;color:var(--muted);text-align:right;padding-top:5px}
+.web-principles{background:var(--paper);color:var(--ink)}
+.web-principles .web-section-label{color:#66675e}
+.web-principles-grid{align-items:start}
+.principles-list{border-top:1px solid rgba(23,24,21,.25)}
+.principles-list article{display:grid;grid-template-columns:35px 1fr;gap:18px;padding:23px 0;border-bottom:1px solid rgba(23,24,21,.25)}
+.principles-list article>b{color:var(--red)}
+.principles-list h3{color:var(--ink)}
+.principles-list p{color:#5d5d55}
+.web-process .process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:25px;padding-top:70px}
+.process-grid article{border-top:1px solid var(--line);padding-top:17px}
+.process-grid article>span{font-size:9px;color:var(--red)}
+.process-grid h3{margin:28px 0 12px;font-size:clamp(19px,2vw,26px)}
+.web-fit{padding-top:clamp(75px,9vw,125px);padding-bottom:clamp(75px,9vw,125px);background:#20221e;display:grid;grid-template-columns:1.1fr .9fr;gap:8vw;align-items:end}
+.web-fit h2{font-size:clamp(58px,7.7vw,108px);margin-top:45px}
+.web-fit-copy p{max-width:43ch;color:#c5c2b9;font-size:13px;line-height:1.7}
+.web-fit-copy>a{margin-top:18px}
+@media(max-width:760px){.web-hero-grid,.web-offer-grid,.web-principles-grid,.web-fit{grid-template-columns:1fr;gap:45px}.web-hero h1{font-size:clamp(76px,15vw,115px)}.web-offer-grid,.web-principles-grid{padding-top:50px}.web-process .process-grid{grid-template-columns:1fr 1fr;row-gap:40px}.web-services article{grid-template-columns:25px 1fr}.web-services small{grid-column:2;text-align:left;padding:0}}
+@media(max-width:520px){.web-kicker,.web-section-label,.web-hero-foot{font-size:7px}.web-hero-foot span:last-child{text-align:right}.web-process .process-grid{grid-template-columns:1fr}.web-fit h2{font-size:clamp(55px,12vw,76px)}}
