@@ -30,3 +30,5 @@ footer{display:flex;justify-content:space-between;align-items:center;gap:22px;pa
 .digital-index span{font-size:11px;color:var(--muted)}
 @media(max-width:760px){.digital-feature-main{grid-template-columns:1fr;gap:48px}.digital-feature-copy h2{font-size:clamp(68px,13vw,100px)}}
 @media(max-width:520px){.digital-feature-top{align-items:flex-start;gap:20px}.digital-feature-top>span{text-align:right;max-width:125px}.digital-index>div{grid-template-columns:1fr;gap:7px}.digital-index small{grid-row:auto}}
+
+@media(max-width:560px){.masthead nav{gap:8px;font-size:8px}.masthead .brand img{width:78px}}
